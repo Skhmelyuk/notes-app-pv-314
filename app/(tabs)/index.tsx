@@ -18,7 +18,7 @@ interface Note {
   completed: boolean;
 }
 
-export default function Index() {
+export default function NotesScreen({ color }: { color: string }) {
   const [notes, setNotes] = useState<Note[]>([]);
 
   const [text, setText] = useState<string>("");
